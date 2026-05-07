@@ -2,8 +2,13 @@
 A Smart Restaurant Management System built using Android Studio.
 
 ## Overview
-SmartServe is a restaurant management application designed to streamline restaurant operations and improve customer experience through a digital ordering and management system.
-The app provides separate functionalities for Management and Customers using Role-Based Authentication & Authorization. Management can dynamically control menu items and handle customer orders, while customers can browse menus, place orders, and pre-book seats conveniently.
+SmartServe is a prototype restaurant management application developed using Android Studio. The app is designed to simplify restaurant operations and improve customer experience through a digital ordering and management system.
+
+It implements Role-Based Authentication & Authorization with two user roles:
+- Management
+- Customers
+
+Management users can dynamically manage menu items and handle customer orders, while customers can browse menus, place orders, and pre-book seats conveniently.
 
 ## Features
 ### Authentication & Authorization
